@@ -1,0 +1,8 @@
+.contact-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    flex-basis: auto;
+    flex-grow: 1;
+
+}
