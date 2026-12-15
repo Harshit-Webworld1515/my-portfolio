@@ -1,0 +1,61 @@
+
+.custom-navbar {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #e9eaf0;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+/* Brand */
+.custom-navbar .navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+/* Navigation links */
+.custom-navbar .navbar-nav {
+  gap: 12px;
+}
+
+.custom-navbar .nav-link {
+  color: #475569 !important;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 8px 14px !important;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  color: #7c3aed !important;
+  background: #f3eefe;
+}
+
+/* Mobile toggler */
+.custom-navbar .navbar-toggler {
+  border: 1px solid #e2e8f0;
+  padding: 7px 10px;
+  box-shadow: none;
+}
+.custom-navbar .navbar-toggler-icon {
+    filter: brightness(0);
+}
+.custom-navbar .navbar-toggler:focus {
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.12);
+}
+
+/* Mobile menu */
+@media (max-width: 991px) {
+  .custom-navbar .navbar-collapse {
+    padding-top: 12px;
+  }
+
+  .custom-navbar .navbar-nav {
+    gap: 4px;
+  }
+}
