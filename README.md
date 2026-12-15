@@ -1,8 +1,17 @@
 # ✨ HarshitVerse — Personal Developer Portfolio
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Bootstrap-Responsive-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-Responsive-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MUI-Components-007FFF?style=for-the-badge&logo=mui&logoColor=white](https://img.shields.io/badge/MUI-Components-007FFF?style=for-the-badge\&logo=mui\&logoColor=white)" /> \</p>
 
-\<p align="center">   A modern, responsive personal portfolio showcasing my skills, projects, experience, and journey as a Full-Stack Developer. \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Bootstrap-Responsive-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/MUI-Components-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
+</p>
+
+<p align="center">
+  A modern, responsive personal portfolio showcasing my skills, projects, experience, and journey as a Full-Stack Developer.
+</p>
+
 
 \<p align="center">   \<a href="YOUR_LIVE_PORTFOLIO_URL">🌐 Live Demo\</a> •   \<a href="[https://github.com/Harshit-Webworld1515](https://github.com/Harshit-Webworld1515)">💻 GitHub\</a> •   \<a href="mailto\:harshitpandit3525\@gmail.com">📩 Contact\</a> \</p>
 
