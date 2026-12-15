@@ -1,0 +1,31 @@
+.train{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+}
+.experience {
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border: 1px solid #e5e7eb;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #ffffff, #f8faff);
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+    transition: all 0.3s ease;
+}
+.experience:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(15, 23, 42, 0.08);
+}
+.chipset{
+    display: flex;
+    flex-wrap: wrap;
+}
+@media (max-width: 768px) {
+.experience {
+    padding: 10px 12px;
+    margin: 16px;
+    width: auto;
+    border: 2px solid #e58;
+
+}
+}
