@@ -11,7 +11,9 @@ function Navbar() {
             <Avatar alt="logo" src="/images/portfoliopic.jpg" />
           </Stack>
         </a>
-
+        <span className="navbar-logo-text">
+          Harshit<span className="logo-accent">Verse</span>
+        </span>
         <button
           className="navbar-toggler"
           type="button"
