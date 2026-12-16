@@ -1,4 +1,4 @@
-import '../styles/skillbutton.css';
+import '../styles/SkillButton.css';
 import { Icon } from '@iconify/react';
 function SkillButton({ text,icon }) {
     return (

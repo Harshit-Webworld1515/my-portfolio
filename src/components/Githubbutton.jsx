@@ -1,4 +1,4 @@
-import '../styles/githubbutton.css';
+import '../styles/Githubbutton.css';
 
 function Githubbutton({ giturl }) {
     return (
