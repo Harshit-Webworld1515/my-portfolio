@@ -27,7 +27,7 @@ function Hero() {
         <div className="col-6 d-flex justify-content-center align-items-center">
           <div className="hero-image-wrapper">
             <img
-              src="/images/portfoliopic.jpg"
+              src="/images/pic2.png"
               alt="Harshit - Full Stack Developer"
               className="hero-image"
             />
