@@ -1,20 +1,32 @@
-# ✨ HarshitVerse — Personal Developer Portfolio
+✨ HarshitVerse — Personal Developer Portfolio
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Bootstrap-Responsive-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-Responsive-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MUI-Components-007FFF?style=for-the-badge&logo=mui&logoColor=white](https://img.shields.io/badge/MUI-Components-007FFF?style=for-the-badge\&logo=mui\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Vite-Fast%20Build-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-Fast%20Build-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Bootstrap-Responsive-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/MUI-Components-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="MUI" />
+  <img src="https://img.shields.io/badge/Vite-Fast%20Build-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+</p>
 
-\<p align="center">   A modern, responsive personal portfolio showcasing my skills, projects, experience, and journey as a Full-Stack Developer. \</p>
+<p align="center">
+  A modern, responsive personal portfolio showcasing my skills, projects, experience, and journey as a Full-Stack Developer.
+</p>
 
-\<p align="center">   \<a href="[https://my-portfolio-delta-eight-98.vercel.app/](https://my-portfolio-delta-eight-98.vercel.app/)">     🌐 Live Demo   \</a>   •   \<a href="[https://github.com/Harshit-Webworld1515](https://github.com/Harshit-Webworld1515)">     💻 GitHub   \</a>   •   \<a href="mailto\:harshitpandit3525\@gmail.com">     📩 Contact   \</a> \</p>
+<p align="center">
+  <a href="https://my-portfolio-delta-eight-98.vercel.app/">🌐 Live Demo</a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/Harshit-Webworld1515">💻 GitHub</a>
+  &nbsp; • &nbsp;
+  <a href="mailto:harshitpandit3525@gmail.com">📩 Contact</a>
+</p>
 
----
+🚀 About The Project
 
-## 🚀 About The Project
-
-**HarshitVerse** is my personal developer portfolio, built using React and modern frontend technologies.
+HarshitVerse is my personal developer portfolio, built using React and modern frontend technologies.
 
 The goal of this project is to present my technical skills, development experience, and projects through a clean, interactive, and responsive user interface.
 
-It highlights my journey as a **Full-Stack Developer (MERN) with Java and Data Structures & Algorithms (DSA)**.
+It highlights my journey as a Full-Stack Developer (MERN) with Java and Data Structures & Algorithms (DSA).
 
 
 ## ✨ Features
